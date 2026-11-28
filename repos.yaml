@@ -1,0 +1,76 @@
+# Machine-readable index. Keep in sync with README.md.
+# status: fork = forked into Select-Technology-US; external = tracked, not forked.
+org: Select-Technology-US
+updated: 2026-11-28
+
+categories:
+  - id: agent-frameworks
+    title: AI Agent Frameworks & Harnesses
+    repos:
+      - { name: deepagents,   status: fork, fork: Select-Technology-US/deepagents,   upstream: langchain-ai/deepagents,   language: Python,     license: MIT }
+      - { name: deepagentsjs, status: fork, fork: Select-Technology-US/deepagentsjs, upstream: langchain-ai/deepagentsjs, language: TypeScript, license: MIT }
+      - { name: goclaw,       status: fork, fork: Select-Technology-US/goclaw,       upstream: nextlevelbuilder/goclaw,   language: Go }
+      - { name: OpenBot,      status: fork, fork: Select-Technology-US/OpenBot,      upstream: CopilotKit/OpenBot,        language: TypeScript, license: MIT }
+      - { name: gbrain,       status: fork, fork: Select-Technology-US/gbrain,       upstream: garrytan/gbrain,           language: TypeScript, license: MIT }
+
+  - id: coding-agents
+    title: AI Coding Agents & Dev Workflow
+    repos:
+      - { name: orca,        status: fork, fork: Select-Technology-US/orca,        upstream: stablyai/orca,           language: TypeScript, license: MIT }
+      - { name: ai-devkit,   status: fork, fork: Select-Technology-US/ai-devkit,   upstream: codeaholicguy/ai-devkit, language: TypeScript, license: Apache-2.0 }
+      - { name: superpowers, status: fork, fork: Select-Technology-US/superpowers, upstream: obra/superpowers,        language: Shell,      license: MIT }
+      - { name: OpenSpec,    status: fork, fork: Select-Technology-US/OpenSpec,    upstream: Fission-AI/OpenSpec,     language: TypeScript, license: MIT }
+      - { name: openidea,    status: fork, fork: Select-Technology-US/openidea,    upstream: l0ng-ai/openidea,                              license: Apache-2.0 }
+
+  - id: agent-skills
+    title: Agent Skills & Plugins
+    repos:
+      - { name: ui-ux-pro-max-skill, status: fork, fork: Select-Technology-US/ui-ux-pro-max-skill, upstream: nextlevelbuilder/ui-ux-pro-max-skill, language: Python, license: MIT }
+      - { name: pm-skills,           status: fork, fork: Select-Technology-US/pm-skills,           upstream: phuryn/pm-skills,                                     license: MIT }
+
+  - id: llm-observability-data
+    title: LLM Observability & AI Data
+    repos:
+      - { name: langfuse, status: fork, fork: Select-Technology-US/langfuse, upstream: langfuse/langfuse, language: TypeScript }
+      - { name: pg-jev,   status: fork, fork: Select-Technology-US/pg-jev,   upstream: realZachi/pg-jev,  language: Shell }
+
+  - id: pm-knowledge
+    title: Project Management & Knowledge Base
+    repos:
+      - { name: plane,   status: fork, fork: Select-Technology-US/plane,   upstream: makeplane/plane, language: TypeScript, license: AGPL-3.0 }
+      - { name: docmost, status: fork, fork: Select-Technology-US/docmost, upstream: docmost/docmost, language: TypeScript, license: AGPL-3.0 }
+
+  - id: forms
+    title: Forms & Schema-driven UI
+    repos:
+      - { name: react-jsonschema-form, status: fork, fork: Select-Technology-US/react-jsonschema-form, upstream: rjsf-team/react-jsonschema-form, language: TypeScript, license: Apache-2.0 }
+      - { name: form-js,               status: fork, fork: Select-Technology-US/form-js,               upstream: bpmn-io/form-js,                 language: JavaScript }
+
+  - id: infra
+    title: Infrastructure, Storage & Ops
+    repos:
+      - { name: seaweedfs, status: fork, fork: Select-Technology-US/seaweedfs, upstream: seaweedfs/seaweedfs, language: Go, license: Apache-2.0 }
+      - { name: aaPanel,   status: fork, fork: Select-Technology-US/aaPanel,   upstream: aaPanel/aaPanel,     language: JavaScript }
+
+  - id: creative-storytold
+    title: Creative Tools — storytold / ArtCraft
+    source: https://github.com/storytold
+    repos:
+      - { name: artcraft,    status: external, upstream: storytold/artcraft,    language: Rust }
+      - { name: photocraft,  status: external, upstream: storytold/photocraft,  language: Rust }
+      - { name: lightcraft,  status: external, upstream: storytold/lightcraft,  language: Rust }
+      - { name: filmcraft,   status: external, upstream: storytold/filmcraft,   language: Rust }
+      - { name: effectcraft, status: external, upstream: storytold/effectcraft, language: Rust }
+      - { name: vectorcraft, status: external, upstream: storytold/vectorcraft, language: Rust }
+      - { name: texturecraft, status: external, upstream: storytold/texturecraft, language: Rust }
+      - { name: figcraft,    status: external, upstream: storytold/figcraft,    language: Rust }
+
+  - id: creative-libs
+    title: Creative Tools — Libraries & Launchers
+    source: https://github.com/storytold
+    repos:
+      - { name: craft-anything,    status: external, upstream: storytold/craft-anything,    language: Rust }
+      - { name: craft-libs,        status: external, upstream: storytold/craft-libs,        language: Rust }
+      - { name: craft-launcher,    status: external, upstream: storytold/craft-launcher,    language: Rust }
+      - { name: artcraft-services, status: external, upstream: storytold/artcraft-services, language: Rust }
+      - { name: autocraft,         status: external, upstream: storytold/autocraft,         language: TypeScript }
